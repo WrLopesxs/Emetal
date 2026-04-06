@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+emetalaluminio.com.br	TRUE	/	FALSE	1999999999	superaflex	eqp5hlrul43hpdpf79q456eph0
+
